@@ -1,0 +1,47 @@
+{
+  "name": "@editorjs/collab-chat",
+  "version": "0.1.0",
+  "keywords": [
+    "codex editor",
+    "chatbot",
+    "collab",
+    "realtime",
+    "editor.js",
+    "editorjs"
+  ],
+  "description": "Collaborative Chat Block Tool for Editor.js",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/collabChat.umd.js",
+  "module": "./dist/collabChat.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/collabChat.mjs",
+      "require": "./dist/collabChat.umd.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:copy": "node scripts/build_dist_copy.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@editorjs/editorjs": "^2.30.7",
+    "vite": "^4.5.0",
+    "vite-plugin-css-injected-by-js": "^3.3.0",
+    "vite-plugin-dts": "^3.9.1",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@codexteam/icons": "^0.3.2",
+    "@editorjs/dom": "^0.0.5",
+    "marked": "^15.0.0",
+    "highlight.js": "^11.11.0",
+    "katex": "^0.16.0"
+  }
+}
